@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="es" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>calidevelops | Portafolio</title>
+  <meta name="description" content="Portafolio personal de calidevelops: proyectos, habilidades y contacto.">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>💻</text></svg>">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- Navegación -->
+  <header class="nav" id="nav">
+    <div class="container nav__inner">
+      <a href="#inicio" class="nav__logo">&lt;cali<span>dev</span> /&gt;</a>
+
+      <nav class="nav__menu" id="navMenu" aria-label="Principal">
+        <a href="#sobre-mi" class="nav__link">Sobre mí</a>
+        <a href="#habilidades" class="nav__link">Habilidades</a>
+        <a href="#proyectos" class="nav__link">Proyectos</a>
+        <a href="#contacto" class="nav__link">Contacto</a>
+      </nav>
+
+      <div class="nav__actions">
+        <button class="icon-btn" id="themeToggle" aria-label="Cambiar tema">
+          <span class="theme-icon">🌙</span>
+        </button>
+        <button class="icon-btn nav__burger" id="navBurger" aria-label="Abrir menú" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero -->
+    <section class="hero" id="inicio">
+      <div class="container hero__inner">
+        <div class="hero__text reveal">
+          <p class="hero__greeting">👋 Hola, soy</p>
+          <h1 class="hero__name" id="heroName">Tu Nombre</h1>
+          <h2 class="hero__role">
+            <span class="typed" id="typed"></span><span class="cursor">|</span>
+          </h2>
+          <p class="hero__desc" id="heroDesc">
+            Desarrollador apasionado por crear soluciones web modernas, limpias y funcionales.
+          </p>
+          <div class="hero__cta">
+            <a href="#proyectos" class="btn btn--primary">Ver proyectos</a>
+            <a href="#contacto" class="btn btn--ghost">Contáctame</a>
+          </div>
+          <div class="hero__social" id="heroSocial"></div>
+        </div>
+
+        <div class="hero__visual reveal">
+          <div class="avatar">
+            <img id="avatar" src="https://github.com/calidevelops.png" alt="Foto de perfil" loading="lazy">
+          </div>
+          <div class="code-card">
+            <div class="code-card__bar"><i></i><i></i><i></i></div>
+<pre><code><span class="k">const</span> dev = {
+  nombre: <span class="s">'calidevelops'</span>,
+  stack: [<span class="s">'HTML'</span>, <span class="s">'CSS'</span>, <span class="s">'JS'</span>],
+  aprendiendo: <span class="b">true</span>,
+};</code></pre>
+          </div>
+        </div>
+      </div>
+      <a href="#sobre-mi" class="hero__scroll" aria-label="Bajar">↓</a>
+    </section>
+
+    <!-- Sobre mí -->
+    <section class="section" id="sobre-mi">
+      <div class="container">
+        <h2 class="section__title reveal"><span>01.</span> Sobre mí</h2>
+        <div class="about reveal">
+          <div class="about__text">
+            <p>
+              Soy Cali, desarrollador en formación con interés en el desarrollo web y en la
+              programación orientada a objetos. Me gusta aprender construyendo: cada proyecto
+              de mi GitHub nace de un reto concreto que me ayuda a dominar una tecnología nueva.
+            </p>
+          </div>
+          <div class="stats" id="stats">
+            <div class="stat"><strong data-stat="public_repos">0</strong><span>Repositorios</span></div>
+            <div class="stat"><strong data-stat="followers">0</strong><span>Seguidores</span></div>
+            <div class="stat"><strong data-stat="following">0</strong><span>Siguiendo</span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Habilidades -->
+    <section class="section section--alt" id="habilidades">
+      <div class="container">
+        <h2 class="section__title reveal"><span>02.</span> Habilidades</h2>
+        <div class="skills" id="skills"></div>
+      </div>
+    </section>
+
+    <!-- Proyectos -->
+    <section class="section" id="proyectos">
+      <div class="container">
+        <h2 class="section__title reveal"><span>03.</span> Proyectos</h2>
+        <div class="filters reveal" id="filters"></div>
+        <div class="projects" id="projects">
+          <p class="loading">Cargando proyectos…</p>
+        </div>
+        <div class="center reveal">
+          <a class="btn btn--ghost" id="moreRepos" href="https://github.com/calidevelops?tab=repositories" target="_blank" rel="noopener">
+            Ver todos en GitHub →
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contacto -->
+    <section class="section section--alt" id="contacto">
+      <div class="container contact reveal">
+        <h2 class="section__title section__title--center"><span>04.</span> Contacto</h2>
+        <p class="contact__text">
+          ¿Tienes una idea, propuesta o simplemente quieres saludar? Mi bandeja está abierta.
+        </p>
+        <form class="contact__form" id="contactForm">
+          <div class="field">
+            <input type="text" id="name" name="name" placeholder=" " required>
+            <label for="name">Nombre</label>
+          </div>
+          <div class="field">
+            <input type="email" id="email" name="email" placeholder=" " required>
+            <label for="email">Correo</label>
+          </div>
+          <div class="field">
+            <textarea id="message" name="message" rows="5" placeholder=" " required></textarea>
+            <label for="message">Mensaje</label>
+          </div>
+          <button type="submit" class="btn btn--primary">Enviar mensaje</button>
+          <p class="form-status" id="formStatus" role="status"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <p>© <span id="year"></span> calidevelops · Hecho con HTML, CSS y JS · Alojado en GitHub Pages</p>
+    </div>
+  </footer>
+
+  <button class="to-top" id="toTop" aria-label="Volver arriba">↑</button>
+
+  <script src="main.js"></script>
+</body>
+</html>
